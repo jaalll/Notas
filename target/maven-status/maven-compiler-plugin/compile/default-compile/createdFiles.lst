@@ -1,0 +1,6 @@
+Dao\Notas.class
+Dao\Usuarios.class
+Modelo\Notas.class
+com\mycompany\notas\JAXRSConfiguration.class
+Modelo\usuario.class
+com\mycompany\notas\resources\JavaEE8Resource.class
